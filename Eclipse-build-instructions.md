@@ -1,0 +1,16 @@
+# Temporary Eclipse build instructions.
+
+## .JAR Files setup
+* Copy all .jar files into the /libs folder inside your Eclipse project folder. If there is no /libs folder, please create one. 
+* Reference the following required dependencies as you normally do in Eclipse 
+* Google GSON 2.3 : https://code.google.com/p/google-gson/
+* Google Guava 18.0 : https://code.google.com/p/guava-libraries/wiki/Release18
+* ADAL 1.0.2 https://github.com/AzureAD/azure-activedirectory-library-for-android
+
+## How to create a .JAR from an .AAR
+An .AAR file it's essentially a .JAR file + Android Resources packed as a zip file.
+* Unpack the .AAR (rename the .AAR to .ZIP if needed) and extract its contents. 
+* Locate the classes.jar file. This is the .jar file required by Eclipse, rename it to odata-engine-android-impl.jar for consistency purposes (if needed) and copy into the /libs folder in your Eclipse project.
+
+
+
