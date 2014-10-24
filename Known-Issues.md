@@ -1,0 +1,2 @@
+- No way to add attachments using the SendMail() action.
+- $expand does not include the expanded entities in the Java/Objective-C classes.
