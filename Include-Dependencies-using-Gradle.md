@@ -31,6 +31,7 @@ repositories {
     maven {
         url "https://dl.bintray.com/msopentech/Maven"
     }
+    jcenter()
 }
 ```
 
