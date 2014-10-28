@@ -12,3 +12,5 @@ First of all, thanks for wanting to help us make this code better for you and ot
 7. Come back to the [upstream repo](https://github.com/OfficeDev/Office-365-SDK-for-Android) and follow the instructions to submit your pull request. Make sure you edit the dialog to submit the PR to the **dev** branch.
 
 We'll review your request and may ask for additional information or changes.
+
+And again, thank you!
