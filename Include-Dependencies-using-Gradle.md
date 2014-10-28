@@ -1,27 +1,4 @@
-To access early private binaries, add this snippet to your project-level Gradle script. Integrate this into the existing `repositories` closure if already there.
-*Warning*: Be careful not commit your API key to git.
-
-```groovy
-repositories {
-    maven {
-        url "https://dl.bintray.com/msopentech/Maven"
-		credentials {
-			username "joshgav"  //your bintray username
-			password "7eae1974..."  //find at https://bintray.com/profile/edit -> API Key
-		}
-    }
-}
-```
-
-For publicly available binaries, you can rely on this from the default project-level Gradle script:
-
-```groovy
-repositories {
-	jcenter()
-}
-```
-
-In either case, then add the SDK dependencies in module-level (app) build scripts:
+For current public versions of the binaries, add the dependencies you need in module-level (app) build scripts:
 
 ```groovy
 dependencies {
@@ -42,5 +19,28 @@ dependencies {
 	compile group: 'com.microsoft.services', name: 'directory-services', version: '0.9.0'
 	compile group: 'com.microsoft.services', name: 'file-services', version: '0.9.0'
 	compile group: 'com.microsoft.services', name: 'list-services', version: '0.9.0'
+}
+```
+
+To access early-release private binaries, add this snippet to your project-level Gradle script. Integrate this into the existing `repositories` closure at the same level as JCenter.
+**Warning**: Be careful not commit your API key to git.
+
+```groovy
+repositories {
+    maven {
+        url "https://dl.bintray.com/msopentech/Maven"
+		credentials {
+			username "joshgav"  //your bintray username
+			password "7eae1974..."  //find at https://bintray.com/profile/edit -> API Key
+		}
+    }
+}
+```
+
+For publicly available binaries, you can rely on this from the default project-level Gradle script:
+
+```groovy
+repositories {
+	jcenter()
 }
 ```
