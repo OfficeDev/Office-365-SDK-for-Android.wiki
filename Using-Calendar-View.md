@@ -12,7 +12,7 @@ List<Event> calendarView = client.getMe().getCalendarView()
 Otherwise, for a particular calendar, use:
 
 ```
-List<Event> calendarViewById = client.getMe().getCalendar(calendarId)
+List<Event> calendarViewForCalendar = client.getMe().getCalendar(calendarId)
                             .getCalendarView()
                             .addParameter("startdatetime", dateStart)
                             .addParameter("enddatetime", dateEnd)
