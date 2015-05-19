@@ -8,7 +8,7 @@ allprojects {
         jcenter()
 
         maven {
-            url  "http://dl.bintray.com/msopentech/Maven"
+            url  "https://dl.bintray.com/msopentech/Maven"
         }
     }
 }
